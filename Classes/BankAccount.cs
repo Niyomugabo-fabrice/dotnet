@@ -13,4 +13,9 @@ public class BankAccount
     public void MakeWithdrawal(decimal amount, DateTime date, string note)
     {
     }
+    public BankAccount(string name, decimal initialBalance)
+{
+    this.Owner = name;
+    this.Balance = initialBalance;
+}
 }
