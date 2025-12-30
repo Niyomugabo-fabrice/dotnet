@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\USER\\Desktop\\INTORE CYAANE\\CODE\\DOTNET\\Introduction to dotnet\\Classes\\Classes.csproj": {}
+    "C:\\Users\\USER\\Desktop\\INTORE CYAANE\\CODE\\DOTNET\\Introduction to dotnet\\classes\\Classes.csproj": {}
   },
   "projects": {
-    "C:\\Users\\USER\\Desktop\\INTORE CYAANE\\CODE\\DOTNET\\Introduction to dotnet\\Classes\\Classes.csproj": {
+    "C:\\Users\\USER\\Desktop\\INTORE CYAANE\\CODE\\DOTNET\\Introduction to dotnet\\classes\\Classes.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\USER\\Desktop\\INTORE CYAANE\\CODE\\DOTNET\\Introduction to dotnet\\Classes\\Classes.csproj",
+        "projectUniqueName": "C:\\Users\\USER\\Desktop\\INTORE CYAANE\\CODE\\DOTNET\\Introduction to dotnet\\classes\\Classes.csproj",
         "projectName": "Classes",
-        "projectPath": "C:\\Users\\USER\\Desktop\\INTORE CYAANE\\CODE\\DOTNET\\Introduction to dotnet\\Classes\\Classes.csproj",
+        "projectPath": "C:\\Users\\USER\\Desktop\\INTORE CYAANE\\CODE\\DOTNET\\Introduction to dotnet\\classes\\Classes.csproj",
         "packagesPath": "C:\\Users\\USER\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\USER\\Desktop\\INTORE CYAANE\\CODE\\DOTNET\\Introduction to dotnet\\Classes\\obj\\",
+        "outputPath": "C:\\Users\\USER\\Desktop\\INTORE CYAANE\\CODE\\DOTNET\\Introduction to dotnet\\classes\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\USER\\AppData\\Roaming\\NuGet\\NuGet.Config"

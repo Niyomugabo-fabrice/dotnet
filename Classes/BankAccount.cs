@@ -2,6 +2,7 @@ namespace Classes;
 
 public class BankAccount
 {
+    private static int s_accountNumberSeed = 1234567890;
     public string Number { get; }
     public string Owner { get; set; }
     public decimal Balance { get; }
@@ -17,5 +18,7 @@ public class BankAccount
 {
     this.Owner = name;
     this.Balance = initialBalance;
+    Number = s_accountNumberSeed.ToString();
+    s_accountNumberSeed++;
 }
 }
